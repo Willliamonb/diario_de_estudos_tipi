@@ -1,1 +1,4 @@
 "Anota‡äes da aula 1 - introdu‡Æo ao GIT" 
+"" 
+"Anota‡äes da aula 2 - Comandos b sicos do Git" 
+"Exercicio 1: Fazer um programa com estrura de repeti‡Æo" 
